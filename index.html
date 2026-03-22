@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resolv — AI Support Agent for SaaS Teams</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a1a; background: #fff; }
+  nav { padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0; }
+  nav .logo { font-size: 20px; font-weight: 600; color: #1a1a1a; }
+  nav a { background: #1a1a1a; color: #fff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 500; }
+  .hero { max-width: 720px; margin: 80px auto; padding: 0 40px; text-align: center; }
+  .badge { display: inline-block; background: #f0f0f0; color: #555; font-size: 13px; padding: 4px 14px; border-radius: 20px; margin-bottom: 24px; }
+  h1 { font-size: 48px; font-weight: 700; line-height: 1.15; color: #1a1a1a; margin-bottom: 20px; }
+  h1 span { color: #6366f1; }
+  .sub { font-size: 19px; color: #555; line-height: 1.6; margin-bottom: 36px; }
+  .cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .cta-primary { background: #6366f1; color: #fff; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .cta-secondary { background: #f5f5f5; color: #1a1a1a; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: 500; font-size: 15px; }
+  .features { max-width: 960px; margin: 80px auto; padding: 0 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+  .feature { background: #fafafa; border: 1px solid #ebebeb; border-radius: 12px; padding: 28px; }
+  .feature-icon { font-size: 28px; margin-bottom: 14px; }
+  .feature h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+  .feature p { font-size: 14px; color: #666; line-height: 1.6; }
+  .pricing { max-width: 900px; margin: 80px auto; padding: 0 40px; text-align: center; }
+  .pricing h2 { font-size: 32px; font-weight: 700; margin-bottom: 10px; }
+  .pricing .sub2 { color: #666; margin-bottom: 40px; font-size: 16px; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .plan { border: 1px solid #ebebeb; border-radius: 12px; padding: 28px; text-align: left; }
+  .plan.featured { border: 2px solid #6366f1; }
+  .plan-name { font-size: 13px; font-weight: 600; color: #888; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 8px; }
+  .plan-price { font-size: 36px; font-weight: 700; margin-bottom: 4px; }
+  .plan-price span { font-size: 16px; font-weight: 400; color: #888; }
+  .plan-desc { font-size: 13px; color: #666; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #f0f0f0; }
+  .plan ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .plan ul li { font-size: 13px; color: #444; padding-left: 18px; position: relative; }
+  .plan ul li::before { content: '✓'; position: absolute; left: 0; color: #6366f1; font-weight: 700; }
+  footer { text-align: center; padding: 40px; color: #999; font-size: 13px; border-top: 1px solid #f0f0f0; margin-top: 80px; }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">Resolv</div>
+  <a href="#pricing">Start free trial</a>
+</nav>
+
+<div class="hero">
+  <div class="badge">AI-powered customer support</div>
+  <h1>Resolve <span>80% of support tickets</span> before you wake up</h1>
+  <p class="sub">Resolv is an AI support agent that learns your product docs and answers customer questions instantly — 24/7, for a fraction of the cost of live chat tools.</p>
+  <div class="cta-group">
+    <a href="#pricing" class="cta-primary">Start 14-day free trial</a>
+    <a href="#features" class="cta-secondary">See how it works</a>
+  </div>
+</div>
+
+<div class="features" id="features">
+  <div class="feature">
+    <div class="feature-icon">⚡</div>
+    <h3>Live in 15 minutes</h3>
+    <p>Paste 2 lines of code on your site. Upload your docs. Resolv starts answering questions immediately — no training required.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-icon">🧠</div>
+    <h3>Answers from your docs</h3>
+    <p>Upload help articles, changelogs, or paste your FAQs. Resolv answers only from your content — never makes things up.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-icon">📥</div>
+    <h3>Smart escalation inbox</h3>
+    <p>When the AI can't help, it hands off to your team with a full conversation summary already written. Zero context switching.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-icon">📊</div>
+    <h3>Product intelligence</h3>
+    <p>See which questions get asked most. Unresolved tickets reveal where your docs have gaps — support becomes a product feed.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-icon">💸</div>
+    <h3>No per-seat pricing</h3>
+    <p>Intercom charges per agent seat. Resolv charges per usage tier. Invite your whole team to the inbox for free.</p>
+  </div>
+  <div class="feature">
+    <div class="feature-icon">🌍</div>
+    <h3>Works everywhere</h3>
+    <p>Add the widget to any website, web app, or docs site. One script tag. No framework required.</p>
+  </div>
+</div>
+
+<div class="pricing" id="pricing">
+  <h2>Simple, honest pricing</h2>
+  <p class="sub2">14-day free trial on all plans. No credit card required to start.</p>
+  <div class="plans">
+    <div class="plan">
+      <div class="plan-name">Starter</div>
+      <div class="plan-price">$29<span>/mo</span></div>
+      <div class="plan-desc">Perfect for indie founders and early-stage products</div>
+      <ul>
+        <li>1 chat widget</li>
+        <li>500 AI replies/month</li>
+        <li>5 knowledge sources</li>
+        <li>Escalation inbox</li>
+        <li>Email support</li>
+      </ul>
+    </div>
+    <div class="plan featured">
+      <div class="plan-name">Pro</div>
+      <div class="plan-price">$59<span>/mo</span></div>
+      <div class="plan-desc">For growing teams handling more volume</div>
+      <ul>
+        <li>5 chat widgets</li>
+        <li>2,000 AI replies/month</li>
+        <li>Unlimited knowledge sources</li>
+        <li>Team inbox + assignments</li>
+        <li>Analytics dashboard</li>
+      </ul>
+    </div>
+    <div class="plan">
+      <div class="plan-name">Growth</div>
+      <div class="plan-price">$99<span>/mo</span></div>
+      <div class="plan-desc">For products with serious support volume</div>
+      <ul>
+        <li>Unlimited widgets</li>
+        <li>Unlimited AI replies</li>
+        <li>Priority AI model</li>
+        <li>Webhook integrations</li>
+        <li>Priority support</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 Resolv. Built for indie founders who have better things to do than answer the same question twice.
+</footer>
+</body>
+</html>
